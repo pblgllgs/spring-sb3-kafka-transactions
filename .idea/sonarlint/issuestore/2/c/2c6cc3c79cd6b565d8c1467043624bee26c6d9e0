@@ -1,0 +1,7 @@
+
+o
+java:S2293K"YReplace the type specification in this constructor call with the diamond operator ("<>").(Íæµ×
+É
+java:S6804"­Either replace the "@Value" annotation with a standard field initialization, use "${propertyName}" to inject a property or use "#{expression}" to evaluate a SpEL expression.(…Î¦Šúÿÿÿÿ
+É
+java:S6804"­Either replace the "@Value" annotation with a standard field initialization, use "${propertyName}" to inject a property or use "#{expression}" to evaluate a SpEL expression.(º®€Ýúÿÿÿÿ
